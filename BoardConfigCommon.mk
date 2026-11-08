@@ -92,6 +92,9 @@ TARGET_COPY_OUT_VENDOR := vendor
 # Framework Matrix
 DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += hardware/samsung/vintf/samsung_framework_compatibility_matrix.xml
 
+# GNSS
+$(call soong_config_set_bool,samsungGnssVars,legacy_betp,true)
+
 # Graphics
 TARGET_USES_VULKAN := true
 
