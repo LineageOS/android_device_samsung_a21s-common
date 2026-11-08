@@ -100,7 +100,7 @@ PRODUCT_PACKAGES += \
 
 # GNSS
 PRODUCT_PACKAGES += \
-    android.hardware.gnss@2.1-service.samsung
+    android.hardware.gnss-service.samsung
 
 # Graphics
 # Device uses high-density artwork where available
