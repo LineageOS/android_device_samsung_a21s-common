@@ -406,7 +406,16 @@ on boot
     chown system system /efs/lpm_info.log
     chmod 0660 /efs/lpm_info.log
 
+    #CPU
+    # The kernel defaults to ondemand, but the EMS tunables used by the power HAL
+    # (emstune freq_boost) only apply to energy_step, the stock governor
+    write /sys/devices/system/cpu/cpufreq/policy0/scaling_governor energy_step
+    write /sys/devices/system/cpu/cpufreq/policy4/scaling_governor energy_step
+
     #GPU
+    # Jump straight to 754 MHz under high load instead of climbing one level per
+    # DVFS period; the default highspeed clock is the minimum clock
+    write /sys/devices/platform/11500000.mali/highspeed_clock 754000
     chown radio system /sys/devices/platform/11500000.mali/cl_boost_disable
     chown radio system /sys/devices/platform/11500000.mali/dvfs_min_lock
     chown radio system /sys/devices/platform/11500000.mali/dvfs_max_lock

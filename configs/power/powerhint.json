@@ -1,26 +1,41 @@
 {
     "Nodes": [
         {
-            "Name": "CPUNormalClusterMinFreq",
+            "Name": "CPUCluster0MinFreq",
             "Path": "/sys/devices/system/cpu/cpu0/cpufreq/scaling_min_freq",
             "Values": [
                 "2002000",
-                "1456000",
-                "1053000",
-                "806000",
+                "1157000",
                 "0"
             ],
             "ResetOnInit": true
         },
         {
-            "Name": "CPUNormalClusterMaxFreq",
+            "Name": "CPUCluster1MinFreq",
+            "Path": "/sys/devices/system/cpu/cpu4/cpufreq/scaling_min_freq",
+            "Values": [
+                "2002000",
+                "1157000",
+                "0"
+            ],
+            "ResetOnInit": true
+        },
+        {
+            "Name": "CPUCluster0MaxFreq",
             "Path": "/sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq",
             "Values": [
                 "2002000",
-                "1742000",
-                "1456000",
-                "1586000",
-                "0"
+                "1586000"
+            ],
+            "DefaultIndex": 0,
+            "ResetOnInit": true
+        },
+        {
+            "Name": "CPUCluster1MaxFreq",
+            "Path": "/sys/devices/system/cpu/cpu4/cpufreq/scaling_max_freq",
+            "Values": [
+                "2002000",
+                "1586000"
             ],
             "DefaultIndex": 0,
             "ResetOnInit": true
@@ -29,9 +44,10 @@
             "Name": "MemFreq",
             "Path": "/sys/devices/platform/17000010.devfreq_mif/devfreq/17000010.devfreq_mif/scaling_devfreq_min",
             "Values": [
-                "-1",
                 "1539000",
-                "421000"
+                "1352000",
+                "1014000",
+                "0"
             ],
             "ResetOnInit": true
         },
@@ -39,12 +55,12 @@
             "Name": "GPUMinFreq",
             "Path": "/sys/kernel/gpu/gpu_min_clock",
             "Values": [
-                "-1",
-                "598000",
-                "377000",
-                "156000",
-                "100000",
+                "1001000",
+                "754000",
                 "0"
+            ],
+            "Comments": [
+                "0 => Unlock"
             ],
             "ResetOnInit": true
         },
@@ -52,21 +68,11 @@
             "Name": "GPUMaxFreq",
             "Path": "/sys/kernel/gpu/gpu_max_clock",
             "Values": [
-                "-1",
-                "598000",
-                "377000",
-                "156000"
+                "0",
+                "598000"
             ],
-            "DefaultIndex": 0,
-            "ResetOnInit": true
-        },
-        {
-            "Name": "CPUMaxFreq",
-            "Path": "/sys/power/cpufreq_max_limit",
-            "Values": [
-                "-1",
-                "2002000",
-                "0"
+            "Comments": [
+                "0 => Unlock"
             ],
             "DefaultIndex": 0,
             "ResetOnInit": true
@@ -76,15 +82,30 @@
             "Path": "/sys/kernel/ems/emstune/req_mode",
             "Values": [
                 "0",
-                "1",
-                "2"
+                "2",
+                "1"
             ],
             "Comments": [
                 "0 => Normal Mode",
-                "1 => Screen-Off Mode",
-                "2 => Camera Mode"
+                "2 => Camera Mode",
+                "1 => Screen-Off Mode"
             ],
             "DefaultIndex": 0,
+            "ResetOnInit": true
+        },
+        {
+            "Name": "EmsTuneReqModeLevel",
+            "Path": "/sys/kernel/ems/emstune/req_mode_level",
+            "Values": [
+                "2",
+                "1",
+                "0"
+            ],
+            "Comments": [
+                "2 => App Launching",
+                "1 => Boost",
+                "0 => Default"
+            ],
             "ResetOnInit": true
         },
         {
@@ -102,7 +123,11 @@
             "Path": "/dev/cpu_dma_latency",
             "Values": [
                 "0x0000002c",
-                "0x00000064"
+                "0x77359400"
+            ],
+            "Comments": [
+                "0x0000002c => 44us, blocks C2 (160us exit latency)",
+                "0x77359400 => PM_QOS_CPU_DMA_LAT_DEFAULT_VALUE, no constraint"
             ],
             "HoldFd": true
         },
@@ -119,81 +144,141 @@
     ],
     "Actions": [
         {
-            "PowerHint": "SUSTAINED_PERFORMANCE",
-            "Node": "CPUNormalClusterMaxFreq",
+            "PowerHint": "INTERACTION",
+            "Node": "CPUCluster0MinFreq",
             "Duration": 0,
-            "Value": "1586000"
-        },
-        {
-            "PowerHint": "SUSTAINED_PERFORMANCE",
-            "Node": "GPUMaxFreq",
-            "Duration": 0,
-            "Value": "377000"
-        },
-        {
-            "PowerHint": "SUSTAINED_PERFORMANCE",
-            "Node": "EmsTuneReqMode",
-            "Duration": 0,
-            "Value": "0"
+            "Value": "1157000"
         },
         {
             "PowerHint": "INTERACTION",
-            "Node": "EmsTuneReqMode",
+            "Node": "CPUCluster1MinFreq",
             "Duration": 0,
-            "Value": "0"
+            "Value": "1157000"
         },
         {
             "PowerHint": "INTERACTION",
-            "Node": "GPUMinFreq",
+            "Node": "MemFreq",
             "Duration": 0,
-            "Value": "156000"
+            "Value": "1014000"
+        },
+        {
+            "PowerHint": "INTERACTION",
+            "Node": "EmsTuneReqModeLevel",
+            "Duration": 0,
+            "Value": "1"
+        },
+        {
+            "PowerHint": "DISPLAY_UPDATE_IMMINENT",
+            "Node": "CPUCluster0MinFreq",
+            "Duration": 100,
+            "Value": "1157000"
+        },
+        {
+            "PowerHint": "DISPLAY_UPDATE_IMMINENT",
+            "Node": "CPUCluster1MinFreq",
+            "Duration": 100,
+            "Value": "1157000"
+        },
+        {
+            "PowerHint": "DISPLAY_UPDATE_IMMINENT",
+            "Node": "EmsTuneReqModeLevel",
+            "Duration": 100,
+            "Value": "1"
         },
         {
             "PowerHint": "LAUNCH",
-            "Node": "CPUNormalClusterMinFreq",
-            "Duration": 3000,
+            "Node": "CPUCluster0MinFreq",
+            "Duration": 5000,
+            "Value": "2002000"
+        },
+        {
+            "PowerHint": "LAUNCH",
+            "Node": "CPUCluster1MinFreq",
+            "Duration": 5000,
             "Value": "2002000"
         },
         {
             "PowerHint": "LAUNCH",
             "Node": "MemFreq",
-            "Duration": 3000,
+            "Duration": 5000,
             "Value": "1539000"
         },
         {
             "PowerHint": "LAUNCH",
+            "Node": "EmsTuneReqModeLevel",
+            "Duration": 5000,
+            "Value": "2"
+        },
+        {
+            "PowerHint": "LAUNCH",
             "Node": "KernelAppStartNotify",
-            "Duration": 3000,
+            "Duration": 5000,
             "Value": "1"
         },
         {
             "PowerHint": "LAUNCH",
+            "Node": "PMQoSCpuDmaLatency",
+            "Duration": 5000,
+            "Value": "0x0000002c"
+        },
+        {
+            "PowerHint": "CAMERA_LAUNCH",
+            "Node": "CPUCluster0MinFreq",
+            "Duration": 1000,
+            "Value": "2002000"
+        },
+        {
+            "PowerHint": "CAMERA_LAUNCH",
+            "Node": "CPUCluster1MinFreq",
+            "Duration": 1000,
+            "Value": "2002000"
+        },
+        {
+            "PowerHint": "CAMERA_LAUNCH",
+            "Node": "MemFreq",
+            "Duration": 1000,
+            "Value": "1539000"
+        },
+        {
+            "PowerHint": "CAMERA_LAUNCH",
+            "Node": "EmsTuneReqModeLevel",
+            "Duration": 1000,
+            "Value": "2"
+        },
+        {
+            "PowerHint": "CAMERA_LAUNCH",
+            "Node": "KernelAppStartNotify",
+            "Duration": 1000,
+            "Value": "1"
+        },
+        {
+            "PowerHint": "CAMERA_LAUNCH",
             "Node": "PMQoSCpuDmaLatency",
             "Duration": 1000,
             "Value": "0x0000002c"
         },
         {
-            "PowerHint": "CAMERA_LAUNCH",
-            "Node": "CPUNormalClusterMinFreq",
-            "Duration": 1000,
+            "PowerHint": "CAMERA_SHOT",
+            "Node": "CPUCluster0MinFreq",
+            "Duration": 500,
             "Value": "2002000"
         },
         {
-            "PowerHint": "CAMERA_LAUNCH",
+            "PowerHint": "CAMERA_SHOT",
+            "Node": "CPUCluster1MinFreq",
+            "Duration": 500,
+            "Value": "2002000"
+        },
+        {
+            "PowerHint": "CAMERA_SHOT",
             "Node": "MemFreq",
-            "Duration": 1000,
+            "Duration": 500,
             "Value": "1539000"
         },
         {
-            "PowerHint": "CAMERA_LAUNCH",
-            "Node": "KernelAppStartNotify",
-            "Duration": 1000,
-            "Value": "1"
-        },
-        {
-            "PowerHint": "CAMERA_LAUNCH",
+            "PowerHint": "CAMERA_SHOT",
             "Node": "PMQoSCpuDmaLatency",
-            "Duration": 1000,
+            "Duration": 500,
             "Value": "0x0000002c"
         },
         {
@@ -221,24 +306,6 @@
             "Value": "2"
         },
         {
-            "PowerHint": "CAMERA_SHOT",
-            "Node": "CPUNormalClusterMinFreq",
-            "Duration": 500,
-            "Value": "2002000"
-        },
-        {
-            "PowerHint": "CAMERA_SHOT",
-            "Node": "MemFreq",
-            "Duration": 500,
-            "Value": "1539000"
-        },
-        {
-            "PowerHint": "CAMERA_SHOT",
-            "Node": "PMQoSCpuDmaLatency",
-            "Duration": 500,
-            "Value": "0x0000002c"
-        },
-        {
             "PowerHint": "AUDIO_LAUNCH",
             "Node": "PMQoSCpuDmaLatency",
             "Duration": 2000,
@@ -251,52 +318,106 @@
             "Value": "0x0000002c"
         },
         {
-            "PowerHint": "EXPENSIVE_RENDERING",
-            "Node": "GPUMinFreq",
-            "Duration": 0,
-            "Value": "156000"
-        },
-        {
-            "PowerHint": "LOW_POWER",
-            "Node": "CPUNormalClusterMaxFreq",
-            "Duration": 0,
-            "Value": "2002000"
-        },
-        {
             "PowerHint": "ML_ACC",
             "Node": "PMQoSCpuDmaLatency",
             "Duration": 2000,
             "Value": "0x0000002c"
         },
         {
-            "PowerHint": "FIXED_PERFORMANCE",
-            "Node": "CPUNormalClusterMinFreq",
+            "PowerHint": "EXPENSIVE_RENDERING",
+            "Node": "GPUMinFreq",
             "Duration": 0,
-            "Value": "2002000"
+            "Value": "754000"
         },
         {
-            "PowerHint": "FIXED_PERFORMANCE",
-            "Node": "CPUNormalClusterMaxFreq",
+            "PowerHint": "EXPENSIVE_RENDERING",
+            "Node": "MemFreq",
             "Duration": 0,
-            "Value": "2002000"
+            "Value": "1352000"
         },
         {
-            "PowerHint": "FIXED_PERFORMANCE",
+            "PowerHint": "SUSTAINED_PERFORMANCE",
+            "Node": "CPUCluster0MaxFreq",
+            "Duration": 0,
+            "Value": "1586000"
+        },
+        {
+            "PowerHint": "SUSTAINED_PERFORMANCE",
+            "Node": "CPUCluster1MaxFreq",
+            "Duration": 0,
+            "Value": "1586000"
+        },
+        {
+            "PowerHint": "SUSTAINED_PERFORMANCE",
             "Node": "GPUMaxFreq",
             "Duration": 0,
             "Value": "598000"
         },
         {
+            "PowerHint": "SUSTAINED_PERFORMANCE",
+            "Node": "EmsTuneReqMode",
+            "Duration": 0,
+            "Value": "0"
+        },
+        {
+            "PowerHint": "LOW_POWER",
+            "Node": "CPUCluster0MaxFreq",
+            "Duration": 0,
+            "Value": "1586000"
+        },
+        {
+            "PowerHint": "LOW_POWER",
+            "Node": "CPUCluster1MaxFreq",
+            "Duration": 0,
+            "Value": "1586000"
+        },
+        {
+            "PowerHint": "FIXED_PERFORMANCE",
+            "Node": "CPUCluster0MinFreq",
+            "Duration": 0,
+            "Value": "2002000"
+        },
+        {
+            "PowerHint": "FIXED_PERFORMANCE",
+            "Node": "CPUCluster1MinFreq",
+            "Duration": 0,
+            "Value": "2002000"
+        },
+        {
+            "PowerHint": "FIXED_PERFORMANCE",
+            "Node": "CPUCluster0MaxFreq",
+            "Duration": 0,
+            "Value": "2002000"
+        },
+        {
+            "PowerHint": "FIXED_PERFORMANCE",
+            "Node": "CPUCluster1MaxFreq",
+            "Duration": 0,
+            "Value": "2002000"
+        },
+        {
             "PowerHint": "FIXED_PERFORMANCE",
             "Node": "GPUMinFreq",
             "Duration": 0,
-            "Value": "598000"
+            "Value": "1001000"
+        },
+        {
+            "PowerHint": "FIXED_PERFORMANCE",
+            "Node": "GPUMaxFreq",
+            "Duration": 0,
+            "Value": "0"
         },
         {
             "PowerHint": "FIXED_PERFORMANCE",
             "Node": "EmsTuneReqMode",
             "Duration": 0,
             "Value": "0"
+        },
+        {
+            "PowerHint": "FIXED_PERFORMANCE",
+            "Node": "EmsTuneReqModeLevel",
+            "Duration": 0,
+            "Value": "1"
         },
         {
             "PowerHint": "DISPLAY_INACTIVE",
