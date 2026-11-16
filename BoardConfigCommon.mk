@@ -36,7 +36,7 @@ BOARD_MKBOOTIMG_ARGS += --ramdisk_offset 0x01000000
 BOARD_MKBOOTIMG_ARGS += --tags_offset 0x00000100
 
 # Camera
-$(call soong_config_set,samsungCameraVars,extra_ids,52,54) # ID=52 is depth camera, ID=54 is macro
+$(call soong_config_set,samsungCameraVars,extra_ids,52$(comma)54) # ID=52 is depth camera, ID=54 is macro
 $(call soong_config_set_bool,samsungCameraVars,usage_64bit,true)
 
 # Compatability Matrix
