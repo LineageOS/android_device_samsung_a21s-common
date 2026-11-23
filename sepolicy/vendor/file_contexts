@@ -41,6 +41,8 @@
 # Graphics
 /dev/mali[0-9]                                                                                            u:object_r:gpu_device:s0
 /dev/g2d                                                                                                  u:object_r:graphics_device:s0
+/vendor/lib(64)?/hw/mapper\.arm\.so                                                                       u:object_r:same_process_hal_file:s0
+/vendor/lib(64)?/libgralloc_registered_handle_pool\.so                                                    u:object_r:same_process_hal_file:s0
 
 # Secmem
 /dev/s5p-smem                                                                                             u:object_r:secmem_device:s0
