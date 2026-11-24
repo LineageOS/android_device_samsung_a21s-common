@@ -43,7 +43,6 @@ vendor/firmware/dax_param.bin
 vendor/firmware/mfc_fw.bin
 
 # Codecs
-vendor/etc/media_codecs_performance.xml
 vendor/etc/media_profiles_V1_0.xml
 
 # Fingerprint
