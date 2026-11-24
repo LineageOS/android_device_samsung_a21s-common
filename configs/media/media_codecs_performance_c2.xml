@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<MediaCodecs>
+    <Encoders>
+        <MediaCodec name="c2.android.h263.encoder" type="video/3gpp" update="true">
+            <!-- measured 90%:364-394 med:385 -->
+            <Limit name="measured-frame-rate-176x144" range="196-730" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:186-198 med:196 -->
+            <Limit name="measured-frame-rate-352x288" range="98-374" /> <!-- N=20 v90%=1.0 -->
+        </MediaCodec>
+        <MediaCodec name="c2.exynos.h263.encoder" type="video/3gpp" update="true">
+            <!-- measured 90%:300-336 med:313 -->
+            <Limit name="measured-frame-rate-176x144" range="167-602" /> <!-- N=20 v90%=1.1 -->
+            <!-- measured 90%:279-307 med:285 -->
+            <Limit name="measured-frame-rate-352x288" range="153-560" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:232-242 med:238 -->
+            <Limit name="measured-frame-rate-704x576" range="120-466" /> <!-- N=20 v90%=1.0 -->
+        </MediaCodec>
+        <MediaCodec name="c2.android.av1.encoder" type="video/av01" update="true">
+            <!-- measured 90%:42-44 med:43 -->
+            <Limit name="measured-frame-rate-320x240" range="21-85" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:12-14 med:13 -->
+            <Limit name="measured-frame-rate-640x360" range="6-26" /> <!-- N=20 v90%=1.0 -->
+        </MediaCodec>
+        <MediaCodec name="c2.android.avc.encoder" type="video/avc" update="true">
+            <!-- measured 90%:70-73 med:71 -->
+            <Limit name="measured-frame-rate-1280x720" range="36-141" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:35-37 med:36 -->
+            <Limit name="measured-frame-rate-1920x1080" range="18-71" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:336-368 med:351 -->
+            <Limit name="measured-frame-rate-320x240" range="183-674" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:153-163 med:159 -->
+            <Limit name="measured-frame-rate-720x480" range="81-307" /> <!-- N=20 v90%=1.0 -->
+        </MediaCodec>
+        <MediaCodec name="c2.exynos.h264.encoder" type="video/avc" update="true">
+            <!-- measured 90%:196-202 med:199 -->
+            <Limit name="measured-frame-rate-1280x720" range="100-393" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:97-99 med:98 -->
+            <Limit name="measured-frame-rate-1920x1080" range="49-196" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:290-315 med:312 -->
+            <Limit name="measured-frame-rate-320x240" range="157-581" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:237-251 med:249 -->
+            <Limit name="measured-frame-rate-720x480" range="125-476" /> <!-- N=20 v90%=1.0 -->
+        </MediaCodec>
+        <MediaCodec name="c2.android.hevc.encoder" type="video/hevc" update="true">
+            <!-- measured 90%:57-61 med:60 -->
+            <Limit name="measured-frame-rate-320x240" range="30-115" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:21-23 med:22 -->
+            <Limit name="measured-frame-rate-512x512" range="11-44" /> <!-- N=20 v90%=1.0 -->
+        </MediaCodec>
+        <MediaCodec name="c2.exynos.hevc.encoder" type="video/hevc" update="true">
+            <!-- measured 90%:148-150 med:149 -->
+            <Limit name="measured-frame-rate-1280x720" range="74-298" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:69-70 med:69 -->
+            <Limit name="measured-frame-rate-1920x1080" range="34-139" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:293-318 med:313 -->
+            <Limit name="measured-frame-rate-320x240" range="158-587" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:244-253 med:249 -->
+            <Limit name="measured-frame-rate-720x480" range="126-489" /> <!-- N=20 v90%=1.0 -->
+        </MediaCodec>
+        <MediaCodec name="c2.android.mpeg4.encoder" type="video/mp4v-es" update="true">
+            <!-- measured 90%:400-441 med:422 -->
+            <Limit name="measured-frame-rate-176x144" range="220-802" /> <!-- N=20 v90%=1.0 -->
+        </MediaCodec>
+        <MediaCodec name="c2.exynos.mpeg4.encoder" type="video/mp4v-es" update="true">
+            <!-- measured 90%:309-340 med:332 -->
+            <Limit name="measured-frame-rate-176x144" range="169-619" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:282-309 med:305 -->
+            <Limit name="measured-frame-rate-352x288" range="154-565" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:246-268 med:264 -->
+            <Limit name="measured-frame-rate-640x480" range="133-494" /> <!-- N=20 v90%=1.0 -->
+        </MediaCodec>
+        <MediaCodec name="c2.android.vp8.encoder" type="video/x-vnd.on2.vp8" update="true">
+            <!-- measured 90%:23-25 med:24 -->
+            <Limit name="measured-frame-rate-1280x720" range="12-48" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:9-11 med:10 -->
+            <Limit name="measured-frame-rate-1920x1080" range="5-20" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:183-192 med:191 -->
+            <Limit name="measured-frame-rate-320x180" range="95-367" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:58-61 med:60 -->
+            <Limit name="measured-frame-rate-640x360" range="30-118" /> <!-- N=20 v90%=1.0 -->
+        </MediaCodec>
+        <MediaCodec name="c2.exynos.vp8.encoder" type="video/x-vnd.on2.vp8" update="true">
+            <!-- measured 90%:190-193 med:192 -->
+            <Limit name="measured-frame-rate-1280x720" range="96-382" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:88-90 med:89 -->
+            <Limit name="measured-frame-rate-1920x1080" range="44-178" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:292-304 med:300 -->
+            <Limit name="measured-frame-rate-320x180" range="151-586" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:254-275 med:261 -->
+            <Limit name="measured-frame-rate-640x360" range="137-510" /> <!-- N=20 v90%=1.0 -->
+        </MediaCodec>
+        <MediaCodec name="c2.android.vp9.encoder" type="video/x-vnd.on2.vp9" update="true">
+            <!-- measured 90%:4-5 med:5 -->
+            <Limit name="measured-frame-rate-1280x720" range="2-10" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:94-99 med:97 -->
+            <Limit name="measured-frame-rate-320x180" range="49-189" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:20-22 med:21 -->
+            <Limit name="measured-frame-rate-640x360" range="10-42" /> <!-- N=20 v90%=1.0 -->
+        </MediaCodec>
+    </Encoders>
+    <Decoders>
+        <MediaCodec name="c2.android.h263.decoder" type="video/3gpp" update="true">
+            <!-- measured 90%:559-593 med:578 -->
+            <Limit name="measured-frame-rate-176x144" range="296-1120" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:451-491 med:473 -->
+            <Limit name="measured-frame-rate-352x288" range="245-903" /> <!-- N=20 v90%=1.0 -->
+        </MediaCodec>
+        <MediaCodec name="c2.exynos.h263.decoder" type="video/3gpp" update="true">
+            <!-- measured 90%:422-433 med:427 -->
+            <Limit name="measured-frame-rate-176x144" range="216-845" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:423-435 med:429 -->
+            <Limit name="measured-frame-rate-352x288" range="217-848" /> <!-- N=20 v90%=1.0 -->
+        </MediaCodec>
+        <MediaCodec name="c2.android.av1-dav1d.decoder" type="video/av01" update="true">
+            <!-- measured 90%:195-201 med:198 -->
+            <Limit name="measured-frame-rate-1280x720" range="100-392" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:105-109 med:107 -->
+            <Limit name="measured-frame-rate-1920x1080" range="54-211" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:416-462 med:439 -->
+            <Limit name="measured-frame-rate-352x288" range="230-834" /> <!-- N=20 v90%=1.1 -->
+            <!-- measured 90%:398-419 med:409 -->
+            <Limit name="measured-frame-rate-640x360" range="209-798" /> <!-- N=20 v90%=1.0 -->
+        </MediaCodec>
+        <MediaCodec name="c2.android.av1.decoder" type="video/av01" update="true">
+            <!-- measured 90%:86-91 med:88 -->
+            <Limit name="measured-frame-rate-1280x720" range="45-174" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:41-44 med:43 -->
+            <Limit name="measured-frame-rate-1920x1080" range="21-84" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:247-257 med:253 -->
+            <Limit name="measured-frame-rate-352x288" range="128-496" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:185-190 med:187 -->
+            <Limit name="measured-frame-rate-640x360" range="94-371" /> <!-- N=20 v90%=1.0 -->
+        </MediaCodec>
+        <MediaCodec name="c2.android.avc.decoder" type="video/avc" update="true">
+            <!-- measured 90%:74-80 med:78 -->
+            <Limit name="measured-frame-rate-1280x720" range="39-150" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:36-38 med:37 -->
+            <Limit name="measured-frame-rate-1920x1080" range="18-73" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:395-425 med:415 -->
+            <Limit name="measured-frame-rate-320x240" range="212-792" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:160-170 med:166 -->
+            <Limit name="measured-frame-rate-720x480" range="84-322" /> <!-- N=20 v90%=1.0 -->
+        </MediaCodec>
+        <MediaCodec name="c2.exynos.h264.decoder" type="video/avc" update="true">
+            <!-- measured 90%:222-223 med:223 -->
+            <Limit name="measured-frame-rate-1280x720" range="111-446" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:99-100 med:100 -->
+            <Limit name="measured-frame-rate-1920x1080" range="49-200" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:420-437 med:430 -->
+            <Limit name="measured-frame-rate-320x240" range="218-842" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:26-27 med:26 -->
+            <Limit name="measured-frame-rate-3840x2160" range="13-53" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:386-398 med:393 -->
+            <Limit name="measured-frame-rate-720x480" range="198-773" /> <!-- N=20 v90%=1.0 -->
+        </MediaCodec>
+        <MediaCodec name="c2.android.hevc.decoder" type="video/hevc" update="true">
+            <!-- measured 90%:122-127 med:125 -->
+            <Limit name="measured-frame-rate-1280x720" range="63-245" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:59-63 med:61 -->
+            <Limit name="measured-frame-rate-1920x1080" range="31-120" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:343-366 med:357 -->
+            <Limit name="measured-frame-rate-352x288" range="182-688" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:252-266 med:260 -->
+            <Limit name="measured-frame-rate-640x360" range="132-505" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:232-250 med:245 -->
+            <Limit name="measured-frame-rate-720x480" range="124-466" /> <!-- N=20 v90%=1.0 -->
+        </MediaCodec>
+        <MediaCodec name="c2.exynos.hevc.decoder" type="video/hevc" update="true">
+            <!-- measured 90%:218-220 med:219 -->
+            <Limit name="measured-frame-rate-1280x720" range="109-438" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:107-108 med:107 -->
+            <Limit name="measured-frame-rate-1920x1080" range="53-215" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:419-429 med:423 -->
+            <Limit name="measured-frame-rate-352x288" range="214-840" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:27-28 med:28 -->
+            <Limit name="measured-frame-rate-3840x2160" range="13-56" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:395-414 med:408 -->
+            <Limit name="measured-frame-rate-640x360" range="206-792" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:382-400 med:395 -->
+            <Limit name="measured-frame-rate-720x480" range="199-766" /> <!-- N=20 v90%=1.0 -->
+        </MediaCodec>
+        <MediaCodec name="c2.android.mpeg4.decoder" type="video/mp4v-es" update="true">
+            <!-- measured 90%:111-119 med:117 -->
+            <Limit name="measured-frame-rate-1280x720" range="59-223" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:485-593 med:563 -->
+            <Limit name="measured-frame-rate-176x144" range="296-971" /> <!-- N=20 v90%=1.1 -->
+            <!-- measured 90%:344-380 med:373 -->
+            <Limit name="measured-frame-rate-480x360" range="189-689" /> <!-- N=20 v90%=1.1 -->
+        </MediaCodec>
+        <MediaCodec name="c2.exynos.mpeg4.decoder" type="video/mp4v-es" update="true">
+            <!-- measured 90%:420-434 med:430 -->
+            <Limit name="measured-frame-rate-176x144" range="216-841" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:405-431 med:426 -->
+            <Limit name="measured-frame-rate-480x360" range="215-811" /> <!-- N=20 v90%=1.0 -->
+        </MediaCodec>
+        <MediaCodec name="c2.android.vp8.decoder" type="video/x-vnd.on2.vp8" update="true">
+            <!-- measured 90%:51-57 med:55 -->
+            <Limit name="measured-frame-rate-1280x720" range="28-104" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:31-33 med:32 -->
+            <Limit name="measured-frame-rate-1920x1080" range="16-64" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:421-460 med:445 -->
+            <Limit name="measured-frame-rate-320x180" range="229-843" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:165-236 med:219 -->
+            <Limit name="measured-frame-rate-640x360" range="117-331" /> <!-- N=20 v90%=1.2 -->
+        </MediaCodec>
+        <MediaCodec name="c2.exynos.vp8.decoder" type="video/x-vnd.on2.vp8" update="true">
+            <!-- measured 90%:234-236 med:235 -->
+            <Limit name="measured-frame-rate-1280x720" range="117-469" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:103-104 med:103 -->
+            <Limit name="measured-frame-rate-1920x1080" range="51-207" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:423-439 med:431 -->
+            <Limit name="measured-frame-rate-320x180" range="219-847" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:390-419 med:416 -->
+            <Limit name="measured-frame-rate-640x360" range="209-782" /> <!-- N=20 v90%=1.0 -->
+        </MediaCodec>
+        <MediaCodec name="c2.android.vp9.decoder" type="video/x-vnd.on2.vp9" update="true">
+            <!-- measured 90%:115-124 med:121 -->
+            <Limit name="measured-frame-rate-1280x720" range="61-232" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:64-70 med:67 -->
+            <Limit name="measured-frame-rate-1920x1080" range="34-130" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:362-384 med:378 -->
+            <Limit name="measured-frame-rate-320x180" range="191-726" /> <!-- N=20 v90%=1.0 -->
+            <!-- measured 90%:240-267 med:259 -->
+            <Limit name="measured-frame-rate-640x360" range="133-482" /> <!-- N=20 v90%=1.1 -->
+        </MediaCodec>
+    </Decoders>
+</MediaCodecs>
