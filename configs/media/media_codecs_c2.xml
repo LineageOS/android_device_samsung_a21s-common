@@ -53,10 +53,10 @@
             <Feature name="low-latency" />
         </MediaCodec>
         <MediaCodec name="c2.exynos.h264.decoder.secure" type="video/avc" >
-            <Limit name="size" min="32x32" max="8192x8192" />  <!-- 1920x1080, 60fps -->
+            <Limit name="size" min="32x32" max="1920x1088" />  <!-- 1920x1080, 60fps -->
             <Limit name="alignment" value="2x2" />
             <Limit name="block-size" value="16x16" />
-            <Limit name="block-count" range="1-262144" />
+            <Limit name="block-count" range="1-8160" />
             <Limit name="blocks-per-second" min="1" max="489600" />
             <Limit name="bitrate" range="1-120000000" />
             <!-- performance point : size[SD, HD, FHD, UHD], fps[24, 25, 30, 50, 60, 120, 200, 240] -->
@@ -96,10 +96,10 @@
             <Feature name="low-latency" />
         </MediaCodec>
         <MediaCodec name="c2.exynos.hevc.decoder.secure" type="video/hevc" >
-            <Limit name="size" min="64x64" max="8192x8192" />  <!-- 1920x1080, 60fps -->
+            <Limit name="size" min="64x64" max="1920x1088" />  <!-- 1920x1080, 60fps -->
             <Limit name="alignment" value="2x2" />
             <Limit name="block-size" value="16x16" />
-            <Limit name="block-count" range="1-262144" />
+            <Limit name="block-count" range="1-8160" />
             <Limit name="blocks-per-second" min="1" max="489600" />
             <Limit name="bitrate" range="1-120000000" />
             <!-- performance point : size[SD, HD, FHD, UHD], fps[24, 25, 30, 50, 60, 120, 200, 240] -->
