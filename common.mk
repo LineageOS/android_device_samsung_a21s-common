@@ -131,7 +131,6 @@ PRODUCT_COPY_FILES += \
 $(call inherit-product, hardware/lineage/generic-ims/ims.mk)
 
 # Kernel
-PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
 PRODUCT_SET_DEBUGFS_RESTRICTIONS := true
 
 # Keymaster
