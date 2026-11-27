@@ -133,11 +133,10 @@ $(call inherit-product, hardware/lineage/generic-ims/ims.mk)
 # Kernel
 PRODUCT_SET_DEBUGFS_RESTRICTIONS := true
 
-# Keymaster
+# KeyMint
 PRODUCT_PACKAGES += \
-    android.hardware.keymaster@4.0-service.samsung
-
-$(call soong_config_set,samsungVars,target_keymaster4_library,//vendor/samsung/a21s-common:libskeymaster4device)
+    android.hardware.security.keymint-service.samsung \
+    libskeymaster4device
 
 # Lineage Health
 PRODUCT_PACKAGES += \
