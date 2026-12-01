@@ -244,9 +244,8 @@ PRODUCT_COPY_FILES += \
 
 # RIL
 PRODUCT_PACKAGES += \
-    libsec-ril \
+    android.hardware.radio-service.samsung \
     secril_config_svc \
-    sehradiomanager \
     cbd
 
 PRODUCT_COPY_FILES += \

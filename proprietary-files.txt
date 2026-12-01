@@ -112,23 +112,14 @@ vendor/etc/plmn_se13.bin
 vendor/lib64/libfloatingfeature.so
 
 ## RIL - from a14 - A145FXXS8CXJ2
-vendor/bin/hw/rild|006374bbdd818b1d6ee83617ddabbf4073974e0e
-vendor/etc/init/vendor.samsung.rilchip.slsi.rc|95aa52333814b340e5064eae3a9bd5cb8a96a3ff
 vendor/etc/vintf/manifest/vendor.samsung.hardware.radio.exclude.slsi.xml|c3f8ea3f6228f2d572081b0c0ae29a251de4350b
-vendor/etc/vintf/manifest/vendor.samsung.hardware.radio_manifest_2_33.xml|e9cdde9d05c5cce32f76bbb164437f43b3288157
-vendor/etc/vintf/manifest/vendor.samsung.hardware.sehradio_manifest_2_33.xml|ebbe359a9b2d78cb88debe79d9183c039afb7c01
 vendor/lib64/libSemDataProps.so|86a95ebb35d80cc1ec2bdd0f80601787f1ef88ba
 vendor/lib64/libSemTelephonyProps.so|659466f18732155cbf308c14924135f2e65a3f48
-vendor/lib64/libril_sem.so|d5032186f98c1ca5b619cab3bb944c6539fffd99
-vendor/lib64/libsec-ril.so:vendor/lib64/libsec-ril-impl.so;FIX_SONAME|5f71c524cb5a34bb800c4340fd5cd6b6ad7841c8|34a9d6319063cc2feacd67e300e79c230a9e0671
+vendor/lib64/libsec-ril.so:vendor/lib64/libsec-ril-impl.so;FIX_SONAME|5f71c524cb5a34bb800c4340fd5cd6b6ad7841c8|3e41edce5a018156ffd13dba0fb3d901bba8eea6
 vendor/lib64/libsemnativecarrierfeature.so|fd821eb580a1f57b60cc483169da891376cbbb12
 vendor/lib64/libsecril-client.so|cbde0c49fd7812229ef92cabec5d28e331a8cc13
 vendor/lib64/vendor.samsung.hardware.radio-V1-ndk.so|669709f8ff7d3435592c518ad0ba087f42b65606
-vendor/lib64/vendor.samsung.hardware.radio.bridge-V1-ndk.so|a324420e0ecab5f08c606f28eb233b68792072c7
 vendor/lib64/vendor.samsung.hardware.radio.channel-V1-ndk.so|e44c75cf85ac8f286cce8877544e2df0403579e2
-vendor/lib64/vendor.samsung.hardware.radio.data-V1-ndk.so|9d4b2dddfe22574fabc94231fc47d6a7ec99fcd1
-vendor/lib64/vendor.samsung.hardware.radio.messaging-V1-ndk.so|23184bdd3a38b864a17cabcd771ee7347da31495
-vendor/lib64/vendor.samsung.hardware.radio.sim-V1-ndk.so|f89b327cf692da0aba6d4304592b52766b736e24
 
 # SECNATIVE
 vendor/lib/libsecnativefeature.so
