@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b11b897e_df9dd2d6",
+        "filename": "sepolicy/vendor/file_contexts",
+        "patchSetId": 1
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 37705
+      },
+      "writtenOn": "2026-12-04T03:42:49Z",
+      "side": 1,
+      "message": "This seems to already be handled by https://review.lineageos.org/c/LineageOS/android_device_samsung_slsi_sepolicy/+/515624",
+      "range": {
+        "startLine": 71,
+        "startChar": 0,
+        "endLine": 71,
+        "endChar": 129
+      },
+      "revId": "044b738290aa517bac9b9751fe92169697eb7b6d",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
